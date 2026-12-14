@@ -24,7 +24,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Reimaginate.DataHub.Agent.Dataverse\Reimaginate.DataHub.Agent.Dataverse.csproj" />
-    <PackageReference Include="Reimaginate.DataHub.Agent.TestFramework" Version="1.4.1" />
+    <PackageReference Include="Reimaginate.DataHub.Agent.TestFramework" Version="1.4.2" />
     <ProjectReference Include="..\..\src\Reimaginate.DataHub.Agent.TestFramework.Dataverse\Reimaginate.DataHub.Agent.TestFramework.Dataverse.csproj" />
     <ProjectReference Include="..\Reimaginate.DataHub.Agent.Dataverse.Tests.Shared\Reimaginate.DataHub.Agent.Dataverse.Tests.Shared.csproj" />
   </ItemGroup>

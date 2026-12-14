@@ -69,7 +69,7 @@ relicense them.
 | `Microsoft.Extensions.Configuration.Binder` | 10.0.14 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Microsoft.Extensions.Configuration.CommandLine` | 10.0.10 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Microsoft.Extensions.Configuration.EnvironmentVariables` | 10.0.0 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Shared |
-| `Microsoft.Extensions.Configuration.EnvironmentVariables` | 10.0.11 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
+| `Microsoft.Extensions.Configuration.EnvironmentVariables` | 10.0.14 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Microsoft.Extensions.Configuration.FileExtensions` | 10.0.14 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Microsoft.Extensions.Configuration.Json` | 10.0.14 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Microsoft.Extensions.Configuration.UserSecrets` | 10.0.14 | [MIT](https://licenses.nuget.org/MIT) | direct | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
@@ -131,7 +131,7 @@ relicense them.
 | `Polly` | 8.8.1 | [BSD-3-Clause](https://licenses.nuget.org/BSD-3-Clause) | direct | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Polly.Core` | 8.7.0 | [BSD-3-Clause](https://licenses.nuget.org/BSD-3-Clause) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Shared |
 | `Polly.Core` | 8.8.1 | [BSD-3-Clause](https://licenses.nuget.org/BSD-3-Clause) | transitive | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
-| `Reimaginate.DataHub.Agent.TestFramework` | 1.4.1 | [MIT](https://github.com/Reimaginate/DataHub.Agent/blob/v1.4.1/LICENSE) | direct | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
+| `Reimaginate.DataHub.Agent.TestFramework` | 1.4.2 | [MIT](https://github.com/Reimaginate/DataHub.Agent/blob/v1.4.2/LICENSE) | direct | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Reimaginate.DataServices` | 1.3.0 | [MIT](https://licenses.nuget.org/MIT) | direct | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Shared, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Reimaginate.DataServices.Cosmos` | 1.3.0 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Shared, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `Reimaginate.Mapper.Abstractions` | 1.3.0 | [MIT](https://licenses.nuget.org/MIT) | direct | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Shared, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
@@ -146,7 +146,7 @@ relicense them.
 | `Reimaginate.Test.Framework.AzureCosmosAgent` | 1.1.8 | [MIT](https://licenses.nuget.org/MIT) | direct | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit |
 | `RESPite` | 3.4.20 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Shared, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `SharpZipLib` | 1.4.2 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
-| `SSH.NET` | 2026.0.0 | [MIT](https://licenses.nuget.org/MIT) | direct | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
+| `SSH.NET` | 2026.0.0 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `StackExchange.Redis` | 3.4.20 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Shared, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
 | `System.ClientModel` | 1.10.0 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse.Tests.Shared |
 | `System.ClientModel` | 1.15.0 | [MIT](https://licenses.nuget.org/MIT) | transitive | Reimaginate.DataHub.Agent.Dataverse, Reimaginate.DataHub.Agent.Dataverse.Tests.Unit, Reimaginate.DataHub.Agent.TestFramework.Dataverse |
