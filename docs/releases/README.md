@@ -2,6 +2,7 @@
 
 Release notes for published versions, newest first.
 
+- [v1.4.10](v1.4.10.md)
 - [v1.4.9](v1.4.9.md)
 - [v1.4.8](v1.4.8.md)
 - [v1.4.7](v1.4.7.md)
